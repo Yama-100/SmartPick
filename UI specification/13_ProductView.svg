@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#FFFFFF"/>
+<rect x="219" y="0" width="1" height="800" rx="0" fill="#E4E4E4"/>
+<text x="28" y="46" font-size="20" fill="#222222" font-weight="700" text-anchor="start">SmartPick</text>
+<text x="28" y="66" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Customer</text>
+<text x="28" y="127" font-size="14" fill="#808080" font-weight="400" text-anchor="start">Home</text>
+<rect x="14" y="148" width="192" height="36" rx="6" fill="#F0F0F0"/>
+<text x="28" y="171" font-size="14" fill="#222222" font-weight="600" text-anchor="start">Menu</text>
+<text x="28" y="215" font-size="14" fill="#808080" font-weight="400" text-anchor="start">Cart</text>
+<text x="28" y="259" font-size="14" fill="#808080" font-weight="400" text-anchor="start">My orders</text>
+<text x="28" y="303" font-size="14" fill="#808080" font-weight="400" text-anchor="start">Profile</text>
+<text x="28" y="766" font-size="13" fill="#808080" font-weight="400" text-anchor="start">Log out</text>
+<text x="252" y="50" font-size="22" fill="#222222" font-weight="600" text-anchor="start">Menu</text>
+<text x="1248" y="48" font-size="13" fill="#808080" font-weight="400" text-anchor="end">Aarav  ·  Cart (3)</text>
+<rect x="252" y="80" width="330" height="36" rx="6" fill="#FFFFFF" stroke="#D0D0D0"/>
+<text x="266" y="103" font-size="13" fill="#808080" font-weight="400" text-anchor="start">Search</text>
+<rect x="594" y="80" width="170" height="36" rx="6" fill="#FFFFFF" stroke="#D0D0D0"/>
+<text x="608" y="103" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Sort: Price  ▾</text>
+<rect x="252" y="134" width="110" height="36" rx="6" fill="#222222"/>
+<text x="307.0" y="157" font-size="13" fill="#FFFFFF" font-weight="500" text-anchor="middle">All</text>
+<rect x="374" y="134" width="110" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="429.0" y="157" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Coffee</text>
+<rect x="496" y="134" width="110" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="551.0" y="157" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Tea</text>
+<rect x="618" y="134" width="110" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="673.0" y="157" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Cold drinks</text>
+<rect x="740" y="134" width="110" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="795.0" y="157" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Food</text>
+<rect x="862" y="134" width="110" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="917.0" y="157" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Bakery</text>
+<rect x="252" y="194" width="316" height="244" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
+<rect x="264" y="206" width="292" height="116" rx="8" fill="#F4F4F4"/>
+<text x="410" y="269" font-size="12" fill="#808080" font-weight="400" text-anchor="middle">Product image</text>
+<text x="268" y="348" font-size="16" fill="#222222" font-weight="700" text-anchor="start">Flat White</text>
+<text x="268" y="370" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Coffee, ready in 4 min</text>
+<text x="268" y="414" font-size="17" fill="#222222" font-weight="800" text-anchor="start">Rs 280</text>
+<rect x="436" y="388" width="116" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="494.0" y="411" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Customize</text>
+<rect x="588" y="194" width="316" height="244" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
+<rect x="600" y="206" width="292" height="116" rx="8" fill="#F4F4F4"/>
+<text x="746" y="269" font-size="12" fill="#808080" font-weight="400" text-anchor="middle">Product image</text>
+<text x="604" y="348" font-size="16" fill="#222222" font-weight="700" text-anchor="start">Iced Latte</text>
+<text x="604" y="370" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Coffee, ready in 3 min</text>
+<text x="604" y="414" font-size="17" fill="#222222" font-weight="800" text-anchor="start">Rs 320</text>
+<rect x="772" y="388" width="116" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="830.0" y="411" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Customize</text>
+<rect x="924" y="194" width="316" height="244" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
+<rect x="936" y="206" width="292" height="116" rx="8" fill="#F4F4F4"/>
+<text x="1082" y="269" font-size="12" fill="#808080" font-weight="400" text-anchor="middle">Product image</text>
+<text x="940" y="348" font-size="16" fill="#222222" font-weight="700" text-anchor="start">Masala Chai</text>
+<text x="940" y="370" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Tea, ready in 5 min</text>
+<text x="940" y="414" font-size="17" fill="#222222" font-weight="800" text-anchor="start">Rs 120</text>
+<rect x="1108" y="388" width="116" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="1166.0" y="411" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Customize</text>
+<rect x="252" y="456" width="316" height="244" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
+<rect x="264" y="468" width="292" height="116" rx="8" fill="#F4F4F4"/>
+<text x="410" y="531" font-size="12" fill="#808080" font-weight="400" text-anchor="middle">Product image</text>
+<text x="268" y="610" font-size="16" fill="#222222" font-weight="700" text-anchor="start">Mango Smoothie</text>
+<text x="268" y="632" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Cold drinks, ready in 5 min</text>
+<text x="268" y="676" font-size="17" fill="#222222" font-weight="800" text-anchor="start">Rs 350</text>
+<rect x="436" y="650" width="116" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="494.0" y="673" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Customize</text>
+<rect x="588" y="456" width="316" height="244" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
+<rect x="600" y="468" width="292" height="116" rx="8" fill="#F4F4F4"/>
+<text x="746" y="531" font-size="12" fill="#808080" font-weight="400" text-anchor="middle">Product image</text>
+<text x="604" y="610" font-size="16" fill="#222222" font-weight="700" text-anchor="start">Chicken Sandwich</text>
+<text x="604" y="632" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Food, ready in 8 min</text>
+<text x="604" y="676" font-size="17" fill="#222222" font-weight="800" text-anchor="start">Rs 420</text>
+<rect x="772" y="650" width="116" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="830.0" y="673" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Customize</text>
+<rect x="924" y="456" width="316" height="244" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
+<rect x="936" y="468" width="292" height="116" rx="8" fill="#F4F4F4"/>
+<text x="1082" y="531" font-size="12" fill="#808080" font-weight="400" text-anchor="middle">Product image</text>
+<text x="940" y="610" font-size="16" fill="#222222" font-weight="700" text-anchor="start">Blueberry Muffin</text>
+<text x="940" y="632" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Bakery, ready in 1 min</text>
+<text x="940" y="676" font-size="17" fill="#222222" font-weight="800" text-anchor="start">Rs 220</text>
+<rect x="1108" y="650" width="116" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="1166.0" y="673" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Customize</text>
+</svg>

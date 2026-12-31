@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#FFFFFF"/>
+<rect x="219" y="0" width="1" height="800" rx="0" fill="#E4E4E4"/>
+<text x="28" y="46" font-size="20" fill="#222222" font-weight="700" text-anchor="start">SmartPick</text>
+<text x="28" y="66" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Customer</text>
+<text x="28" y="127" font-size="14" fill="#808080" font-weight="400" text-anchor="start">Home</text>
+<text x="28" y="171" font-size="14" fill="#808080" font-weight="400" text-anchor="start">Menu</text>
+<rect x="14" y="192" width="192" height="36" rx="6" fill="#F0F0F0"/>
+<text x="28" y="215" font-size="14" fill="#222222" font-weight="600" text-anchor="start">Cart</text>
+<text x="28" y="259" font-size="14" fill="#808080" font-weight="400" text-anchor="start">My orders</text>
+<text x="28" y="303" font-size="14" fill="#808080" font-weight="400" text-anchor="start">Profile</text>
+<text x="28" y="766" font-size="13" fill="#808080" font-weight="400" text-anchor="start">Log out</text>
+<text x="252" y="50" font-size="22" fill="#222222" font-weight="600" text-anchor="start">Place order</text>
+<text x="1248" y="48" font-size="13" fill="#808080" font-weight="400" text-anchor="end">Aarav  ·  Cart (3)</text>
+
+<rect x="252" y="84" width="620" height="520" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
+<text x="272" y="114" font-size="15" fill="#222222" font-weight="600" text-anchor="start">Pickup details</text>
+
+<!-- Fixed field: Pickup date -->
+<g opacity="0.45">
+<text x="272" y="150" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Pickup date * (yyyy-MM-dd)</text>
+<rect x="272" y="158" width="280" height="38" rx="6" fill="#FFFFFF" stroke="#D0D0D0"/>
+<text x="284" y="182" font-size="13" fill="#808080" font-weight="400" text-anchor="start">2026-12-30</text>
+</g>
+
+<!-- Editable field: Pickup time -->
+<text x="572" y="150" font-size="12" fill="#222222" font-weight="400" text-anchor="start">Pickup time * (07:00 to 20:00)</text>
+<rect x="572" y="158" width="280" height="38" rx="6" fill="#FFFFFF" stroke="#D0D0D0"/>
+<text x="584" y="182" font-size="13" fill="#222222" font-weight="400" text-anchor="start">10:30</text>
+
+<!-- Fixed field: Name -->
+<g opacity="0.45">
+<text x="272" y="240" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Name</text>
+<rect x="272" y="248" width="280" height="38" rx="6" fill="#FFFFFF" stroke="#D0D0D0"/>
+<text x="284" y="272" font-size="13" fill="#808080" font-weight="400" text-anchor="start">Aarav Sharma</text>
+</g>
+
+<!-- Fixed field: Phone -->
+<g opacity="0.45">
+<text x="572" y="240" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Phone</text>
+<rect x="572" y="248" width="280" height="38" rx="6" fill="#FFFFFF" stroke="#D0D0D0"/>
+<text x="584" y="272" font-size="13" fill="#808080" font-weight="400" text-anchor="start">98XXXXXXXX</text>
+</g>
+
+<!-- Editable field: Order note -->
+<text x="272" y="330" font-size="12" fill="#222222" font-weight="400" text-anchor="start">Order note</text>
+<rect x="272" y="338" width="580" height="90" rx="6" fill="#FFFFFF" stroke="#D0D0D0"/>
+<text x="284" y="362" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Optional</text>
+
+<text x="272" y="470" font-size="14" fill="#222222" font-weight="400" text-anchor="start">◉ Pay at counter</text>
+<rect x="272" y="495" width="580" height="60" rx="8" fill="#F4F4F4"/>
+<text x="290" y="531" font-size="15" fill="#222222" font-weight="700" text-anchor="start">Earliest estimated pickup: 10:17</text>
+<rect x="272" y="640" width="140" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="342.0" y="663" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Back to cart</text>
+<rect x="702" y="640" width="170" height="36" rx="6" fill="#222222"/>
+<text x="787.0" y="663" font-size="13" fill="#FFFFFF" font-weight="500" text-anchor="middle">Place order</text>
+
+<rect x="892" y="84" width="356" height="300" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
+<text x="912" y="114" font-size="15" fill="#222222" font-weight="600" text-anchor="start">Order summary</text>
+<text x="912" y="154" font-size="15" fill="#222222" font-weight="400" text-anchor="start">1 × Flat White   Rs 350</text>
+<text x="912" y="194" font-size="15" fill="#222222" font-weight="400" text-anchor="start">1 × Chicken Sandwich   Rs 420</text>
+<text x="912" y="234" font-size="15" fill="#222222" font-weight="400" text-anchor="start">1 × Masala Chai   Rs 120</text>
+<text x="912" y="274" font-size="15" fill="#222222" font-weight="800" text-anchor="start">Total   Rs 890</text>
+</svg>

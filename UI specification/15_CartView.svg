@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#FFFFFF"/>
+<rect x="219" y="0" width="1" height="800" rx="0" fill="#E4E4E4"/>
+<text x="28" y="46" font-size="20" fill="#222222" font-weight="700" text-anchor="start">SmartPick</text>
+<text x="28" y="66" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Customer</text>
+<text x="28" y="127" font-size="14" fill="#808080" font-weight="400" text-anchor="start">Home</text>
+<text x="28" y="171" font-size="14" fill="#808080" font-weight="400" text-anchor="start">Menu</text>
+<rect x="14" y="192" width="192" height="36" rx="6" fill="#F0F0F0"/>
+<text x="28" y="215" font-size="14" fill="#222222" font-weight="600" text-anchor="start">Cart</text>
+<text x="28" y="259" font-size="14" fill="#808080" font-weight="400" text-anchor="start">My orders</text>
+<text x="28" y="303" font-size="14" fill="#808080" font-weight="400" text-anchor="start">Profile</text>
+<text x="28" y="766" font-size="13" fill="#808080" font-weight="400" text-anchor="start">Log out</text>
+<text x="252" y="50" font-size="22" fill="#222222" font-weight="600" text-anchor="start">Your cart</text>
+<text x="1248" y="48" font-size="13" fill="#808080" font-weight="400" text-anchor="end">Aarav  ·  Cart (3)</text>
+<rect x="252" y="119" width="690" height="1" rx="0" fill="#BBBBBB"/>
+<text x="264.0" y="107" font-size="12" fill="#808080" font-weight="600" text-anchor="start">Item</text>
+<text x="436.5" y="107" font-size="12" fill="#808080" font-weight="600" text-anchor="start">Options</text>
+<text x="609.0" y="107" font-size="12" fill="#808080" font-weight="600" text-anchor="start">Qty</text>
+<text x="781.5" y="107" font-size="12" fill="#808080" font-weight="600" text-anchor="start">Subtotal</text>
+<rect x="252" y="120" width="690" height="39" rx="4" fill="#F2F2F2"/>
+<rect x="252" y="159" width="690" height="1" rx="0" fill="#E4E4E4"/>
+<text x="264.0" y="145" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Flat White</text>
+<text x="436.5" y="145" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Extra shot</text>
+<text x="609.0" y="145" font-size="13" fill="#222222" font-weight="400" text-anchor="start">1</text>
+<text x="781.5" y="145" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Rs 350</text>
+<rect x="252" y="199" width="690" height="1" rx="0" fill="#E4E4E4"/>
+<text x="264.0" y="185" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Chicken Sandwich</text>
+<text x="436.5" y="185" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Toasted</text>
+<text x="609.0" y="185" font-size="13" fill="#222222" font-weight="400" text-anchor="start">1</text>
+<text x="781.5" y="185" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Rs 420</text>
+<rect x="252" y="239" width="690" height="1" rx="0" fill="#E4E4E4"/>
+<text x="264.0" y="225" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Masala Chai</text>
+<text x="436.5" y="225" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Less sugar</text>
+<text x="609.0" y="225" font-size="13" fill="#222222" font-weight="400" text-anchor="start">1</text>
+<text x="781.5" y="225" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Rs 120</text>
+<rect x="252" y="260" width="120" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="312.0" y="283" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Edit item</text>
+<rect x="384" y="260" width="110" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="439.0" y="283" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Remove</text>
+<rect x="506" y="260" width="170" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="591.0" y="283" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Undo last change</text>
+<rect x="962" y="84" width="286" height="240" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
+<text x="982" y="114" font-size="15" fill="#222222" font-weight="600" text-anchor="start">Summary</text>
+<text x="982" y="160" font-size="13" fill="#808080" font-weight="400" text-anchor="start">3 items, about 17 min</text>
+<text x="982" y="215" font-size="32" fill="#222222" font-weight="800" text-anchor="start">Rs 890</text>
+<rect x="982" y="260" width="246" height="36" rx="6" fill="#222222"/>
+<text x="1105.0" y="283" font-size="13" fill="#FFFFFF" font-weight="500" text-anchor="middle">Choose pickup time</text>
+</svg>

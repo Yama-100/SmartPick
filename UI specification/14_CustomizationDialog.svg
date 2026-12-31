@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Segoe UI, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#FFFFFF"/>
+<rect x="219" y="0" width="1" height="800" rx="0" fill="#E4E4E4"/>
+<text x="28" y="46" font-size="20" fill="#222222" font-weight="700" text-anchor="start">SmartPick</text>
+<text x="28" y="66" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Customer</text>
+<text x="28" y="127" font-size="14" fill="#808080" font-weight="400" text-anchor="start">Home</text>
+<rect x="14" y="148" width="192" height="36" rx="6" fill="#F0F0F0"/>
+<text x="28" y="171" font-size="14" fill="#222222" font-weight="600" text-anchor="start">Menu</text>
+<text x="28" y="215" font-size="14" fill="#808080" font-weight="400" text-anchor="start">Cart</text>
+<text x="28" y="259" font-size="14" fill="#808080" font-weight="400" text-anchor="start">My orders</text>
+<text x="28" y="303" font-size="14" fill="#808080" font-weight="400" text-anchor="start">Profile</text>
+<text x="28" y="766" font-size="13" fill="#808080" font-weight="400" text-anchor="start">Log out</text>
+<text x="252" y="50" font-size="22" fill="#222222" font-weight="600" text-anchor="start">Menu</text>
+<text x="1248" y="48" font-size="13" fill="#808080" font-weight="400" text-anchor="end">Aarav  ·  Cart (3)</text>
+<rect x="252" y="80" width="330" height="36" rx="6" fill="#FFFFFF" stroke="#D0D0D0"/>
+<text x="266" y="103" font-size="13" fill="#808080" font-weight="400" text-anchor="start">Search</text>
+<rect x="594" y="80" width="170" height="36" rx="6" fill="#FFFFFF" stroke="#D0D0D0"/>
+<text x="608" y="103" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Sort: Price  ▾</text>
+<rect x="252" y="134" width="110" height="36" rx="6" fill="#222222"/>
+<text x="307.0" y="157" font-size="13" fill="#FFFFFF" font-weight="500" text-anchor="middle">All</text>
+<rect x="374" y="134" width="110" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="429.0" y="157" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Coffee</text>
+<rect x="496" y="134" width="110" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="551.0" y="157" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Tea</text>
+<rect x="618" y="134" width="110" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="673.0" y="157" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Cold drinks</text>
+<rect x="740" y="134" width="110" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="795.0" y="157" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Food</text>
+<rect x="862" y="134" width="110" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="917.0" y="157" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Bakery</text>
+<rect x="252" y="194" width="316" height="244" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
+<rect x="264" y="206" width="292" height="116" rx="8" fill="#F4F4F4"/>
+<text x="410" y="269" font-size="12" fill="#808080" font-weight="400" text-anchor="middle">Product image</text>
+<text x="268" y="348" font-size="16" fill="#222222" font-weight="700" text-anchor="start">Flat White</text>
+<text x="268" y="370" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Coffee, ready in 4 min</text>
+<text x="268" y="414" font-size="17" fill="#222222" font-weight="800" text-anchor="start">Rs 280</text>
+<rect x="436" y="388" width="116" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="494.0" y="411" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Customize</text>
+<rect x="588" y="194" width="316" height="244" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
+<rect x="600" y="206" width="292" height="116" rx="8" fill="#F4F4F4"/>
+<text x="746" y="269" font-size="12" fill="#808080" font-weight="400" text-anchor="middle">Product image</text>
+<text x="604" y="348" font-size="16" fill="#222222" font-weight="700" text-anchor="start">Iced Latte</text>
+<text x="604" y="370" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Coffee, ready in 3 min</text>
+<text x="604" y="414" font-size="17" fill="#222222" font-weight="800" text-anchor="start">Rs 320</text>
+<rect x="772" y="388" width="116" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="830.0" y="411" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Customize</text>
+<rect x="924" y="194" width="316" height="244" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
+<rect x="936" y="206" width="292" height="116" rx="8" fill="#F4F4F4"/>
+<text x="1082" y="269" font-size="12" fill="#808080" font-weight="400" text-anchor="middle">Product image</text>
+<text x="940" y="348" font-size="16" fill="#222222" font-weight="700" text-anchor="start">Masala Chai</text>
+<text x="940" y="370" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Tea, ready in 5 min</text>
+<text x="940" y="414" font-size="17" fill="#222222" font-weight="800" text-anchor="start">Rs 120</text>
+<rect x="1108" y="388" width="116" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="1166.0" y="411" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Customize</text>
+<rect x="252" y="456" width="316" height="244" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
+<rect x="264" y="468" width="292" height="116" rx="8" fill="#F4F4F4"/>
+<text x="410" y="531" font-size="12" fill="#808080" font-weight="400" text-anchor="middle">Product image</text>
+<text x="268" y="610" font-size="16" fill="#222222" font-weight="700" text-anchor="start">Mango Smoothie</text>
+<text x="268" y="632" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Cold drinks, ready in 5 min</text>
+<text x="268" y="676" font-size="17" fill="#222222" font-weight="800" text-anchor="start">Rs 350</text>
+<rect x="436" y="650" width="116" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="494.0" y="673" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Customize</text>
+<rect x="588" y="456" width="316" height="244" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
+<rect x="600" y="468" width="292" height="116" rx="8" fill="#F4F4F4"/>
+<text x="746" y="531" font-size="12" fill="#808080" font-weight="400" text-anchor="middle">Product image</text>
+<text x="604" y="610" font-size="16" fill="#222222" font-weight="700" text-anchor="start">Chicken Sandwich</text>
+<text x="604" y="632" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Food, ready in 8 min</text>
+<text x="604" y="676" font-size="17" fill="#222222" font-weight="800" text-anchor="start">Rs 420</text>
+<rect x="772" y="650" width="116" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="830.0" y="673" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Customize</text>
+<rect x="924" y="456" width="316" height="244" rx="8" fill="#FFFFFF" stroke="#E4E4E4"/>
+<rect x="936" y="468" width="292" height="116" rx="8" fill="#F4F4F4"/>
+<text x="1082" y="531" font-size="12" fill="#808080" font-weight="400" text-anchor="middle">Product image</text>
+<text x="940" y="610" font-size="16" fill="#222222" font-weight="700" text-anchor="start">Blueberry Muffin</text>
+<text x="940" y="632" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Bakery, ready in 1 min</text>
+<text x="940" y="676" font-size="17" fill="#222222" font-weight="800" text-anchor="start">Rs 220</text>
+<rect x="1108" y="650" width="116" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="1166.0" y="673" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Customize</text>
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#00000040"/>
+<rect x="340.0" y="150.0" width="600" height="500" rx="10" fill="#FFFFFF"/>
+<text x="368.0" y="190.0" font-size="19" fill="#222222" font-weight="600" text-anchor="start">Customize Flat White</text>
+<text x="904.0" y="188.0" font-size="16" fill="#808080" font-weight="400" text-anchor="start">✕</text>
+<text x="368.0" y="236.0" font-size="12" fill="#808080" font-weight="600" text-anchor="start">Size</text>
+<text x="368.0" y="262.0" font-size="14" fill="#222222" font-weight="400" text-anchor="start">◉ Regular    ○ Large +Rs 60</text>
+<text x="368.0" y="306.0" font-size="12" fill="#808080" font-weight="600" text-anchor="start">Milk</text>
+<text x="368.0" y="332.0" font-size="14" fill="#222222" font-weight="400" text-anchor="start">◉ Whole    ○ Oat +Rs 50    ○ Soy +Rs 50</text>
+<text x="368.0" y="376.0" font-size="12" fill="#808080" font-weight="600" text-anchor="start">Extras</text>
+<text x="368.0" y="402.0" font-size="14" fill="#222222" font-weight="400" text-anchor="start">☑ Extra shot +Rs 70    ☐ Vanilla +Rs 40</text>
+<text x="368.0" y="445.0" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Quantity</text>
+<rect x="368.0" y="453.0" width="130" height="38" rx="6" fill="#FFFFFF" stroke="#D0D0D0"/>
+<text x="380.0" y="477.0" font-size="13" fill="#808080" font-weight="400" text-anchor="start">1  ▴▾</text>
+<text x="368.0" y="535.0" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Subtotal</text>
+<text x="368.0" y="564.0" font-size="22" fill="#222222" font-weight="700" text-anchor="start">Rs 350</text>
+<rect x="618.0" y="586.0" width="110" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="673.0" y="609.0" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Cancel</text>
+<rect x="740.0" y="586.0" width="172" height="36" rx="6" fill="#222222"/>
+<text x="826.0" y="609.0" font-size="13" fill="#FFFFFF" font-weight="500" text-anchor="middle">Add to cart</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0NjI5ODk4Zi1mNmY3LTQwMzAtOWEzNC1kN2UyODIwY2Q2YTYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaFUdzO2ZtQerk2J9TFlldT8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1Yjg4ZGQ1Ny1jNmVjLTQ0NmMtYmZiMS04MmQwNjIyYWNlNzlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoUHRILC0bNuXo7CPEwcQlyQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggfBXMqLnXYCFbTVxEFExDg/ekQWjL6Kepwq9jhNXe4DukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLnygRBvKHqLfmxpx2V+VJoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIKrzSgHUsoPyIdfa+m9sG1yXNsVAeKMaDBAN/M/NwtFjZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSaRZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQ2Mjk4OThmLWY2ZjctNDAzMC05YTM0LWQ3ZTI4MjBjZDZhNi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQyMDQ3YWFmLWJkODEtNDBlYS04NGNkLTMyOTAzOTk2NmUzZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB8FcyouddgIVtNXEQUTEOD96RBaMvop6nCr2OE1d7gO6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggWObOPxF1qXzCtWiEj/4Fnl/tcEdcpOcZT5XhvsUXX0GiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggWgOjMd8PuEhh3Pjh/b9sWXCbwJUvPqkKtfl8LMLCxo10Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGazEhe5k0Maq2Afh8ogt9t6HSTmBC8ouIOvDIbMdsqs0jed/bhg6kuySzASGVjG9SI6m6+XdQ0OuEYzfPk0bRI=</c2pa:manifest></metadata></svg>

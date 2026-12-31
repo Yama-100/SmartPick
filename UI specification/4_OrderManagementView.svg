@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#FFFFFF"/>
+<rect x="219" y="0" width="1" height="800" rx="0" fill="#E4E4E4"/>
+<text x="28" y="46" font-size="20" fill="#222222" font-weight="700" text-anchor="start">SmartPick</text>
+<text x="28" y="66" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Admin</text>
+<text x="28" y="127" font-size="14" fill="#808080" font-weight="400" text-anchor="start">Dashboard</text>
+<rect x="14" y="148" width="192" height="36" rx="6" fill="#F0F0F0"/>
+<text x="28" y="171" font-size="14" fill="#222222" font-weight="600" text-anchor="start">Orders</text>
+<text x="28" y="215" font-size="14" fill="#808080" font-weight="400" text-anchor="start">Products</text>
+<text x="28" y="259" font-size="14" fill="#808080" font-weight="400" text-anchor="start">Categories</text>
+<text x="28" y="303" font-size="14" fill="#808080" font-weight="400" text-anchor="start">Customers</text>
+<text x="28" y="766" font-size="13" fill="#808080" font-weight="400" text-anchor="start">Log out</text>
+<text x="252" y="50" font-size="22" fill="#222222" font-weight="600" text-anchor="start">Orders</text>
+<text x="1248" y="48" font-size="13" fill="#808080" font-weight="400" text-anchor="end">Priya</text>
+<rect x="252" y="80" width="330" height="36" rx="6" fill="#FFFFFF" stroke="#D0D0D0"/>
+<text x="266" y="103" font-size="13" fill="#808080" font-weight="400" text-anchor="start">Search</text>
+<rect x="594" y="80" width="170" height="36" rx="6" fill="#FFFFFF" stroke="#D0D0D0"/>
+<text x="608" y="103" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Sort: Date  ▾</text>
+<rect x="252" y="169" width="996" height="1" rx="0" fill="#BBBBBB"/>
+<text x="262" y="157" font-size="12" fill="#808080" font-weight="600" text-anchor="start">Order</text>
+<text x="352" y="157" font-size="12" fill="#808080" font-weight="600" text-anchor="start">Date</text>
+<text x="447" y="157" font-size="12" fill="#808080" font-weight="600" text-anchor="start">Items</text>
+<text x="767" y="157" font-size="12" fill="#808080" font-weight="600" text-anchor="start">Qty</text>
+<text x="812" y="157" font-size="12" fill="#808080" font-weight="600" text-anchor="start">Ordered</text>
+<text x="892" y="157" font-size="12" fill="#808080" font-weight="600" text-anchor="start">Pickup</text>
+<text x="962" y="157" font-size="12" fill="#808080" font-weight="600" text-anchor="start">Lead time</text>
+<text x="1062" y="157" font-size="12" fill="#808080" font-weight="600" text-anchor="start">Total</text>
+<text x="1142" y="157" font-size="12" fill="#808080" font-weight="600" text-anchor="start">Status</text>
+<rect x="252" y="209" width="996" height="1" rx="0" fill="#E4E4E4"/>
+<text x="262" y="195" font-size="13" fill="#222222" font-weight="400" text-anchor="start">#SP-1044</text>
+<text x="352" y="195" font-size="13" fill="#222222" font-weight="400" text-anchor="start">30 Dec</text>
+<text x="447" y="195" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Iced Latte, Blueberry Muffin</text>
+<text x="767" y="195" font-size="13" fill="#222222" font-weight="400" text-anchor="start">2</text>
+<text x="812" y="195" font-size="13" fill="#222222" font-weight="400" text-anchor="start">10:12</text>
+<text x="892" y="195" font-size="13" fill="#222222" font-weight="400" text-anchor="start">10:45</text>
+<text x="962" y="195" font-size="13" fill="#222222" font-weight="400" text-anchor="start">33 min</text>
+<text x="1062" y="195" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Rs 540</text>
+<text x="1142" y="195" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Received</text>
+<rect x="252" y="249" width="996" height="1" rx="0" fill="#E4E4E4"/>
+<text x="262" y="235" font-size="13" fill="#222222" font-weight="400" text-anchor="start">#SP-1043</text>
+<text x="352" y="235" font-size="13" fill="#222222" font-weight="400" text-anchor="start">30 Dec</text>
+<text x="447" y="235" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Latte, Veg Keema Bowl, Buff….more</text>
+<text x="767" y="235" font-size="13" fill="#222222" font-weight="400" text-anchor="start">4</text>
+<text x="812" y="235" font-size="13" fill="#222222" font-weight="400" text-anchor="start">10:02</text>
+<text x="892" y="235" font-size="13" fill="#222222" font-weight="400" text-anchor="start">10:25</text>
+<text x="962" y="235" font-size="13" fill="#222222" font-weight="400" text-anchor="start">23 min</text>
+<text x="1062" y="235" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Rs 1,140</text>
+<text x="1142" y="235" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Preparing</text>
+<rect x="252" y="289" width="996" height="1" rx="0" fill="#E4E4E4"/>
+<text x="262" y="275" font-size="13" fill="#222222" font-weight="400" text-anchor="start">#SP-1042</text>
+<text x="352" y="275" font-size="13" fill="#222222" font-weight="400" text-anchor="start">30 Dec</text>
+<text x="447" y="275" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Flat White, Chicken Sandwich….more</text>
+<text x="767" y="275" font-size="13" fill="#222222" font-weight="400" text-anchor="start">3</text>
+<text x="812" y="275" font-size="13" fill="#222222" font-weight="400" text-anchor="start">10:00</text>
+<text x="892" y="275" font-size="13" fill="#222222" font-weight="400" text-anchor="start">10:30</text>
+<text x="962" y="275" font-size="13" fill="#222222" font-weight="400" text-anchor="start">30 min</text>
+<text x="1062" y="275" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Rs 890</text>
+<text x="1142" y="275" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Confirmed</text>
+<rect x="252" y="329" width="996" height="1" rx="0" fill="#E4E4E4"/>
+<text x="262" y="315" font-size="13" fill="#222222" font-weight="400" text-anchor="start">#SP-1041</text>
+<text x="352" y="315" font-size="13" fill="#222222" font-weight="400" text-anchor="start">30 Dec</text>
+<text x="447" y="315" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Flat White</text>
+<text x="767" y="315" font-size="13" fill="#222222" font-weight="400" text-anchor="start">1</text>
+<text x="812" y="315" font-size="13" fill="#222222" font-weight="400" text-anchor="start">09:55</text>
+<text x="892" y="315" font-size="13" fill="#222222" font-weight="400" text-anchor="start">10:20</text>
+<text x="962" y="315" font-size="13" fill="#222222" font-weight="400" text-anchor="start">25 min</text>
+<text x="1062" y="315" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Rs 280</text>
+<text x="1142" y="315" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Preparing</text>
+<rect x="252" y="369" width="996" height="1" rx="0" fill="#E4E4E4"/>
+<text x="262" y="355" font-size="13" fill="#222222" font-weight="400" text-anchor="start">#SP-1040</text>
+<text x="352" y="355" font-size="13" fill="#222222" font-weight="400" text-anchor="start">30 Dec</text>
+<text x="447" y="355" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Mango Smoothie, Masala Chai</text>
+<text x="767" y="355" font-size="13" fill="#222222" font-weight="400" text-anchor="start">2</text>
+<text x="812" y="355" font-size="13" fill="#222222" font-weight="400" text-anchor="start">09:40</text>
+<text x="892" y="355" font-size="13" fill="#222222" font-weight="400" text-anchor="start">10:05</text>
+<text x="962" y="355" font-size="13" fill="#222222" font-weight="400" text-anchor="start">25 min</text>
+<text x="1062" y="355" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Rs 470</text>
+<text x="1142" y="355" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Ready</text>
+<rect x="252" y="409" width="996" height="1" rx="0" fill="#E4E4E4"/>
+<text x="262" y="395" font-size="13" fill="#222222" font-weight="400" text-anchor="start">#SP-1039</text>
+<text x="352" y="395" font-size="13" fill="#222222" font-weight="400" text-anchor="start">30 Dec</text>
+<text x="447" y="395" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Mango Smoothie</text>
+<text x="767" y="395" font-size="13" fill="#222222" font-weight="400" text-anchor="start">1</text>
+<text x="812" y="395" font-size="13" fill="#222222" font-weight="400" text-anchor="start">09:20</text>
+<text x="892" y="395" font-size="13" fill="#222222" font-weight="400" text-anchor="start">09:45</text>
+<text x="962" y="395" font-size="13" fill="#222222" font-weight="400" text-anchor="start">25 min</text>
+<text x="1062" y="395" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Rs 350</text>
+<text x="1142" y="395" font-size="13" fill="#222222" font-weight="400" text-anchor="start">Picked Up</text>
+</svg>

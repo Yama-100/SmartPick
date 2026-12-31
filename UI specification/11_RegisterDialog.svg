@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#FFFFFF"/>
+<text x="640" y="150" font-size="30" fill="#222222" font-weight="700" text-anchor="middle">SmartPick</text>
+<text x="640" y="180" font-size="14" fill="#808080" font-weight="400" text-anchor="middle">Sign in to continue</text>
+<text x="450" y="240" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Email</text>
+<rect x="450" y="248" width="380" height="38" rx="6" fill="#FFFFFF" stroke="#D0D0D0"/>
+<text x="462" y="272" font-size="13" fill="#808080" font-weight="400" text-anchor="start">you@example.com</text>
+<text x="450" y="320" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Password</text>
+<rect x="450" y="328" width="380" height="38" rx="6" fill="#FFFFFF" stroke="#D0D0D0"/>
+<text x="462" y="352" font-size="13" fill="#808080" font-weight="400" text-anchor="start">••••••••</text>
+<text x="640" y="405" font-size="14" fill="#222222" font-weight="400" text-anchor="middle">◉ Customer      ○ Administrator</text>
+<rect x="450" y="435" width="380" height="36" rx="6" fill="#222222"/>
+<text x="640.0" y="458" font-size="13" fill="#FFFFFF" font-weight="500" text-anchor="middle">Sign in</text>
+<rect x="450" y="483" width="380" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="640.0" y="506" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Create account</text>
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#00000040"/>
+<rect x="380.0" y="140.0" width="520" height="520" rx="10" fill="#FFFFFF"/>
+<text x="408.0" y="180.0" font-size="19" fill="#222222" font-weight="600" text-anchor="start">Create your account</text>
+<text x="864.0" y="178.0" font-size="16" fill="#808080" font-weight="400" text-anchor="start">✕</text>
+<text x="408.0" y="216.0" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Full name *</text>
+<rect x="408.0" y="224.0" width="464" height="38" rx="6" fill="#FFFFFF" stroke="#D0D0D0"/>
+<text x="420.0" y="248.0" font-size="13" fill="#808080" font-weight="400" text-anchor="start">Aarav Sharma</text>
+<text x="408.0" y="290.0" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Email *</text>
+<rect x="408.0" y="298.0" width="464" height="38" rx="6" fill="#FFFFFF" stroke="#D0D0D0"/>
+<text x="420.0" y="322.0" font-size="13" fill="#808080" font-weight="400" text-anchor="start">name@domain.com</text>
+<text x="408.0" y="364.0" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Phone *</text>
+<rect x="408.0" y="372.0" width="464" height="38" rx="6" fill="#FFFFFF" stroke="#D0D0D0"/>
+<text x="420.0" y="396.0" font-size="13" fill="#808080" font-weight="400" text-anchor="start">98XXXXXXXX</text>
+<text x="408.0" y="438.0" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Password *</text>
+<rect x="408.0" y="446.0" width="464" height="38" rx="6" fill="#FFFFFF" stroke="#D0D0D0"/>
+<text x="420.0" y="470.0" font-size="13" fill="#808080" font-weight="400" text-anchor="start">At least 8 characters</text>
+<text x="408.0" y="512.0" font-size="12" fill="#808080" font-weight="400" text-anchor="start">Confirm password *</text>
+<rect x="408.0" y="520.0" width="464" height="38" rx="6" fill="#FFFFFF" stroke="#D0D0D0"/>
+<text x="420.0" y="544.0" font-size="13" fill="#808080" font-weight="400" text-anchor="start">Repeat password</text>
+<rect x="620.0" y="600.0" width="110" height="36" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="675.0" y="623.0" font-size="13" fill="#222222" font-weight="500" text-anchor="middle">Cancel</text>
+<rect x="742.0" y="600.0" width="130" height="36" rx="6" fill="#222222"/>
+<text x="807.0" y="623.0" font-size="13" fill="#FFFFFF" font-weight="500" text-anchor="middle">Register</text>
+</svg>
